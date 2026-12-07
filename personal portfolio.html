@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: #fff8fc;
+    color: #493b55;
+}
+
+/* Navigation */
+nav {
+    background: #ffffff;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 15px #e8cde5;
+}
+
+.logo {
+    color: #c052a5;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #59465e;
+    margin-left: 18px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #df65ad;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 90vh;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    background: linear-gradient(120deg, #ffe1f0, #e9dcff, #dff5ff);
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    color: #a64091;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    font-size: 25px;
+    color: #7452a2;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.hero img {
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 45% 45% 20% 20%;
+    border: 8px solid white;
+    box-shadow: 0 10px 25px #cba8d8;
+}
+
+.btn {
+    display: inline-block;
+    background: #c052a5;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #8452b0;
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+section {
+    padding: 75px 10%;
+}
+
+.heading {
+    text-align: center;
+    color: #b34b9a;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.about {
+    text-align: center;
+    background: white;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    font-size: 17px;
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 28px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #ead5ec;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px #d9b4df;
+}
+
+.card h3 {
+    color: #a64d9c;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.card:nth-child(3n+1) {
+    border-top: 5px solid #f5a8cb;
+}
+
+.card:nth-child(3n+2) {
+    border-top: 5px solid #b9a2ee;
+}
+
+.card:nth-child(3n) {
+    border-top: 5px solid #91d9dc;
+}
+
+/* Skills */
+.skills {
+    background: #fff0f8;
+}
+
+.skill {
+    background: white;
+    padding: 17px;
+    border-radius: 15px;
+    width: 220px;
+    text-align: center;
+    font-weight: bold;
+    color: #8551a0;
+    box-shadow: 0 4px 12px #e9cfe8;
+}
+
+/* Projects */
+.projects {
+    background: #f7f0ff;
+}
+
+/* Hobbies */
+.hobbies {
+    background: #fff9e9;
+}
+
+/* Contact */
+.contact {
+    background: linear-gradient(120deg, #f9dff0, #e6ddff);
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+    font-size: 17px;
+}
+
+footer {
+    background: #60466c;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Animation */
+.hero-text {
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero img {
+        width: 220px;
+        height: 250px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">My Portfolio ♡</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Home -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h2>Hello, Welcome to My World! ✨</h2>
+        <h1>I'm sharvani</h1>
+        <h2>Aspiring Web Developer</h2>
+        <p>
+            Welcome to my personal portfolio!
+            I am a passionate student who loves learning
+            new technologies, exploring creativity and
+            building interesting projects.
+        </p>
+        <a href="#about" class="btn">Discover More ♡</a>
+    </div>
+
+    <img src="C:\Users\sharv\Downloads\STUDENT.jpg"
+         alt="My Profile Photo">
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2 class="heading">About Me 🌸</h2>
+    <p>
+        Hello! I am Your Name, a college student interested
+        in technology and creativity. I enjoy learning
+        programming languages and creating websites.
+        My goal is to improve my knowledge, develop new
+        skills and become a successful professional.
+    </p>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2 class="heading">My Education 🎓</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>School Education</h3>
+            <p>School Name</p>
+            <p>Completed Schooling</p>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate</h3>
+            <p>College Name</p>
+            <p>Completed Intermediate</p>
+        </div>
+
+        <div class="card">
+            <h3>Graduation</h3>
+            <p>College Name</p>
+            <p>Current Course / Year</p>
+        </div>
+    </div>
+</section>
+
+<!-- Skills -->
+<section class="skills" id="skills">
+    <h2 class="heading">My Skills 💻</h2>
+
+    <div class="card-container">
+        <div class="skill">🌐 HTML</div>
+        <div class="skill">🎨 CSS</div>
+        <div class="skill">🐍 Python</div>
+        <div class="skill">💡 Problem Solving</div>
+        <div class="skill">🤝 Communication</div>
+        <div class="skill">✨ Creativity</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section class="projects" id="projects">
+    <h2 class="heading">My Projects 🚀</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>A creative website to introduce myself
+            and showcase my skills.</p>
+        </div>
+
+        <div class="card">
+            <h3>Indian Festivals Website</h3>
+            <p>A website explaining Indian festivals,
+            traditions and celebrations.</p>
+        </div>
+
+        <div class="card">
+            <h3>Restaurant Website</h3>
+            <p>A website displaying restaurant menus,
+            dishes and other details.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Hobbies -->
+<section class="hobbies" id="hobbies">
+    <h2 class="heading">My Hobbies 🎀</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>🎨 Crafting</h3>
+            <p>Creating handmade and creative things.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Coding</h3>
+            <p>Exploring new technologies and coding.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎵 Music</h3>
+            <p>Listening to music in my free time.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements">
+    <h2 class="heading">My Achievements 🏆</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Academic Learning</h3>
+            <p>Learning programming and web development.</p>
+        </div>
+
+        <div class="card">
+            <h3>Creative Projects</h3>
+            <p>Participating in creative website projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>New Skills</h3>
+            <p>Continuously improving my technical skills.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2 class="heading">Let's Connect! 💌</h2>
+
+    <p>Thank you for visiting my portfolio!</p>
+    <p>📧 Email: yourmail@example.com</p>
+    <p>📍 Location: Your City</p>
+
+    <a href="mailto:yourmail@example.com" class="btn">
+        Contact Me ♡
+    </a>
+</section>
+
+<footer>
+    <p>Made with ♡ by Your Name</p>
+    <p>© 2026 My Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
